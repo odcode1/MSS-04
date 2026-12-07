@@ -96,3 +96,16 @@ plt.ylabel('y')
 
 
 plt.show()
+
+####putting them all in the same coordinate system
+
+plot_dict={"Sigmoid":sigmoid(x),
+           "tanh":tanh(x),
+           "ReLu":relu(x),
+           "Leaky_ReLu":leaky_relu(x),
+           "SoftPlus":softplus(x),
+           "ELU": elu(x)}
+
+for name, function in plot_dict.items():
+    None
+
