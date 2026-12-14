@@ -130,11 +130,3 @@ print(([[-1],[0],[1]]),NNv(inputArray=([[-1],[0],[1]])))
 print(([[0.5],[-2.4],[1.2]]),NNv(inputArray=([[0.5],[-2.4],[1.2]])))
 print(([[0.04],[-0.10],[0.06]]),NNv(inputArray=([[0.04],[-0.10],[0.06]])))
 
-class layer():
-    def __init__(self,n_inputs,n_neurons):
-        self.n_inputs=n_inputs
-        self.n_neurons=n_neurons
-        self.weights=np.zeros(n_neurons,n_inputs)
-        self.bias=np.zeros(n_neurons)
-    def activations(self,x):
-        sigmoid(np.dot(self.weights,x)+self.bias)

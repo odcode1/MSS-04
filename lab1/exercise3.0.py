@@ -97,7 +97,7 @@ plt.ylabel('y')
 
 plt.show()
 
-####putting them all in the same coordinate system
+####putting them all in the same coordinate system   (INCOMPLETE)
 
 plot_dict={"Sigmoid":sigmoid(x),
            "tanh":tanh(x),
@@ -109,3 +109,4 @@ plot_dict={"Sigmoid":sigmoid(x),
 for name, function in plot_dict.items():
     None
 
+#####################
